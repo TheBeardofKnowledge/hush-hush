@@ -1,3 +1,5 @@
+Script for Copier Company installers to use for client installations of an MFD/MFP/Network Scanner
+
 DO NOT, FOR THE LOVE OF GOD, USE THIS AS-IS WITHOUT CHANGING THE PWD SCHEME!!!
 While there is a variable request for the first part on the authentication (client name), the second part is static.  This at least introduces unique scheme per client, but still.
 
